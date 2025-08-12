@@ -1,0 +1,38 @@
+body, html {
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+button {
+    background-color: grey;
+    color: #ffffff;
+    width: 5vw;
+    height: 5vw;
+    margin-bottom: 1vh;
+    gap: 25px;
+    border-radius: 10px;
+}
+
+
+#startTimer {
+    background-color: darkgreen;
+}
+
+#pauseTimer {
+    background-color: darkblue;
+}
+
+#resetTimer {
+    background-color: darkred;
+}
+
+@media (max-width: 600px) {
+  button {
+    width: 25vw;
+    height: 25vw;
+    margin: 0.5vh;
+    font-size: 0.8em;
+  }
+}
+
